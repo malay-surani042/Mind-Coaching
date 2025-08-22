@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bright Minds Coaching Center</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    * {
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fafafa;
+      font-weight: 400;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+    }
+
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+
+    .nav-link:hover {
+      color: #ffd700 !important;
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)),
+      url('https://images.unsplash.com/photo-1603570411326-0196f7f9e98e?auto=format&fit=crop&w=1600&q=80') no-repeat center center;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      animation: fadeInDown 1s ease-in-out;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    .btn-hero {
+      margin-top: 25px;
+      padding: 12px 30px;
+      font-size: 1rem;
+      border-radius: 30px;
+      background: #ff6f61;
+      color: white;
+      border: none;
+      transition: all 0.3s;
+    }
+
+    .btn-hero:hover {
+      background: #ff3d3d;
+      transform: scale(1.1);
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 0;
+    }
+
+    .section-title {
+      font-weight: 700;
+      text-align: center;
+      color: #333;
+      font-size: 2rem;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      width: 80px;
+      height: 4px;
+      background: #2575fc;
+      display: block;
+      margin: 10px auto;
+      border-radius: 2px;
+    }
+
+    /* Cards & Effects */
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Footer */
+    
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    hr.section-divider {
+      border-top: 2px dashed #ccc;
+      margin: 60px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Bright Minds</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="container">
+      <h1>Welcome to Bright Minds Coaching</h1>
+      <p>Learn. Grow. Succeed with India's Top Educators</p>
+      <a href="#contact" class="btn btn-hero">Get Started</a>
+    </div>
+  </header>
+
+  <!-- Courses Section -->
+  <section id="courses">
+    <div class="container" data-aos="fade-up">
+      <h2 class="section-title">Our Courses</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4 border-0 shadow-sm text-center" style="background: #f0f8ff;">
+            <h5>📘 Maths (6th–12th)</h5>
+            <p>From basics to Olympiad & JEE, we cover it all with clarity and care.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 border-0 shadow-sm text-center" style="background: #e8f5e9;">
+            <h5>🔬 Science (Physics, Chem, Bio)</h5>
+            <p>Concept-driven coaching to ace NEET & Boards with regular practicals.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 border-0 shadow-sm text-center" style="background: #fff3e0;">
+            <h5>🗣️ English & Soft Skills</h5>
+            <p>Improve fluency, writing & confidence with expert-led sessions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- Why Choose Us -->
+  <section id="why" style="background: linear-gradient(to bottom, #e0f7fa, #ffffff);">
+    <div class="container" data-aos="fade-up">
+      <h2 class="section-title">Why Choose Us?</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card text-center p-4 shadow-sm border-0">
+            <h5>🏆 Top Educators</h5>
+            <p>Handpicked tutors from IITs, NITs, and teaching legends.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card text-center p-4 shadow-sm border-0">
+            <h5>👨‍🏫 Personal Mentorship</h5>
+            <p>Each student gets individual focus through our mentor program.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card text-center p-4 shadow-sm border-0">
+            <h5>📊 Weekly Assessments</h5>
+            <p>Monitor progress with live quizzes, reports, and parent feedback.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container" data-aos="fade-up">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="contact-card">
+            <h5>Bright Minds Coaching Center</h5>
+            <p><strong>Email:</strong> contact@brightminds.com</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Address:</strong> 123 Learning Street, EduCity, India</p>
+            <form class="mt-4">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <input type="text" class="form-control" placeholder="Your Name" required />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <input type="email" class="form-control" placeholder="Your Email" required />
+                </div>
+              </div>
+              <div class="mb-3">
+                <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-warning w-100 fw-semibold" style="color: white; background: linear-gradient(to right, #ff416c, #ff4b2b); border: none;">
+                ✉️ Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bright Minds Coaching Center. Designed by a Computer Engineer.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
+
